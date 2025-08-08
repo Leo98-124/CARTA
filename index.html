@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loviu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- FORMULARIO DE CÓDIGO -->
+        <div class="login-form" id="loginForm">
+            <h1>TE AMO COLACHÓN 💖</h1>
+            <p class="hint">Ingresa el código secreto de 4 dígitos</p>
+
+            <div class="lock-container">
+                <div class="lock-icon" id="lockIcon">🔒</div>
+                <div class="digit-display">
+                    <div class="digit-box" id="digit1">-</div>
+                    <div class="digit-box" id="digit2">-</div>
+                    <div class="digit-box" id="digit3">-</div>
+                    <div class="digit-box" id="digit4">-</div>
+                </div>
+            </div>
+
+            <div class="keypad">
+                <button class="key" onclick="addDigit('1')">1</button>
+                <button class="key" onclick="addDigit('2')">2</button>
+                <button class="key" onclick="addDigit('3')">3</button>
+                <button class="key" onclick="addDigit('4')">4</button>
+                <button class="key" onclick="addDigit('5')">5</button>
+                <button class="key" onclick="addDigit('6')">6</button>
+                <button class="key" onclick="addDigit('7')">7</button>
+                <button class="key" onclick="addDigit('8')">8</button>
+                <button class="key" onclick="addDigit('9')">9</button>
+                <div></div>
+                <button class="key" onclick="addDigit('0')">0</button>
+                <div></div>
+            </div>
+
+            <div class="control-buttons">
+                <button class="control-btn clear-btn" onclick="clearCode()">Borrar</button>
+            </div>
+
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+        </div>
+
+        <!-- CONTENIDO ROMÁNTICO OCULTO -->
+        <div class="content" id="content" style="display: none;">
+            <h1>FELIZ 8 MI AMOR, 2 AÑOS JUNTOS 🎉</h1>
+            <img src="imagen.jpg" alt="Carta romántica" class="romantic-image">
+            <div class="romantic-text">
+                <p>En este aniversario quiero recordarte lo especial que eres para mí. Cada día contigo es un regalo, y mi amor por ti crece más con el tiempo. Gracias por ser mi todo.</p>
+                <p class="gradient-text">💘 Te Amo más allá de las palabras. 💘</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS Y AUDIO -->
+    <script src="script.js"></script>
+    <audio id="bgMusic" loop>
+        <source src="cancion.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+</body>
+</html>
